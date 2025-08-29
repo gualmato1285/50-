@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beca Doble Especialidad – F&G Educational Society</title>
+  <meta name="description" content="Beca Doble F&G: Odontología + Medicina Interna. −50% en tu segunda especialidad. Exclusivo para alumnos activos 2025. Cupos limitados por 72 horas." />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" rel="stylesheet" />
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui'] },
+          boxShadow: {
+            glow: '0 10px 30px rgba(212, 175, 55, 0.25)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root{
+      --blue:#0F4C81;      /* azul F&G */
+      --cyan:#22d3ee;      /* cian acento */
+      --gold:#D4AF37;      /* dorado F&G */
+      --ink:#0b1220;        /* negro azulado */
+    }
+    /* Glass card */
+    .glass{ background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.05)); border:1px solid rgba(255,255,255,0.15); backdrop-filter: blur(10px); }
+    .tag{ background: linear-gradient(90deg, rgba(34,211,238,0.18), rgba(212,175,55,0.18)); border:1px solid rgba(255,255,255,0.15); color:#e2e8f0; }
+    .btn-gold{ position:relative; display:inline-flex; align-items:center; gap:.6rem; background:var(--gold); color:#0f172a; font-weight:800; padding:.95rem 1.25rem; border-radius:.85rem; box-shadow: 0 6px 20px rgba(212,175,55,.25); transition: all 0.2s ease-in-out; }
+    .btn-gold:hover{ filter:brightness(1.08); transform: translateY(-2px); box-shadow: 0 10px 25px rgba(212,175,55,.3); }
+    .hero-pattern{ background-image: radial-gradient(1200px 400px at 10% -10%, rgba(34,211,238,.35) 0%, transparent 60%), radial-gradient(800px 300px at 110% 10%, rgba(212,175,55,.22) 0%, transparent 65%), radial-gradient(900px 300px at 50% 110%, rgba(34,211,238,.18) 0%, transparent 65%); }
+    .gridlines { background-image: linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 40px 40px; mask-image: linear-gradient(to bottom, black, transparent); }
+    .badge-dot { width:.55rem; height:.55rem; border-radius:9999px; background:#34d399; box-shadow:0 0 0 0 rgba(52, 211, 153, .7); animation: pulseDot 2s infinite; }
+    @keyframes pulseDot { 0%{ box-shadow: 0 0 0 0 rgba(52,211,153,.6)} 70%{ box-shadow: 0 0 0 14px rgba(52,211,153,0)} 100%{ box-shadow: 0 0 0 0 rgba(52,211,153,0)} }
+    /* Floating WA */
+    .wa-fab{ position:fixed; right:1.25rem; bottom:1.25rem; z-index:60 }
+    .ping{ position:absolute; inset:0; border-radius:9999px; animation: ping 1.5s cubic-bezier(0,0,.2,1) infinite; background: rgba(212,175,55,.28)}
+    @keyframes ping{ 75%,100%{ transform:scale(2); opacity:0 } }
+  </style>
+</head>
+
+<body class="bg-slate-950 text-slate-100 antialiased">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-slate-950/60 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <img src="https://i.imgur.com/1aBIOjr.png" alt="F&G" class="h-10 w-auto rounded-md shadow-glow border border-white/10 bg-white/5" loading="lazy"/>
+        <div class="leading-tight">
+          <p class="text-xs text-slate-400 uppercase tracking-widest">F&G Educational Society</p>
+          <p class="font-extrabold">Beca Doble Especialidad</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="#activar" class="btn-gold text-sm md:text-base"><i class="fa-solid fa-bolt"></i> Activar mi beca</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative hero-pattern">
+    <div class="absolute inset-0 gridlines"></div>
+    <div class="max-w-7xl mx-auto px-4 py-16 md:py-20 relative">
+      <div class="text-center max-w-3xl mx-auto">
+        <div class="inline-flex items-center gap-2 tag rounded-full px-3 py-1 text-[10px] md:text-xs uppercase tracking-wider">
+          <span class="badge-dot"></span>
+          Exclusivo 2025 · Solo alumnos que han culminado alguno de nuestros diplomados e inscritos en el diplomado de Odontología
+        </div>
+        <h1 class="mt-4 text-3xl md:text-5xl font-black leading-tight">
+          Odontología <span class="text-[color:var(--cyan)]">+</span> <span class="text-white">Medicina Interna</span>
+        </h1>
+        <p class="mt-3 text-slate-300 text-base md:text-lg">Obtén <span class="font-extrabold text-[color:var(--gold)]">−50% de beca</span> para cursar <span class="font-semibold text-cyan-300">Medicina Interna</span> como tu segunda especialidad. Beneficio de pertenencia, no es descuento masivo.</p>
+
+        <!-- COUNTDOWN -->
+        <div id="countdownWrap" class="mt-8">
+          <p class="text-xs uppercase tracking-widest text-slate-400">La beca vence en</p>
+          <!-- Set a specific deadline based on the current date -->
+          <div id="countdown" class="mt-2 grid grid-cols-4 gap-3 justify-center max-w-md mx-auto" data-deadline="2025-09-01T23:59:59-05:00">
+            <div class="glass rounded-xl p-4 text-center">
+              <div id="cd-d" class="text-3xl md:text-4xl font-black">--</div>
+              <div class="text-[10px] md:text-xs uppercase tracking-wide text-slate-300">Días</div>
+            </div>
+            <div class="glass rounded-xl p-4 text-center">
+              <div id="cd-h" class="text-3xl md:text-4xl font-black">--</div>
+              <div class="text-[10px] md:text-xs uppercase tracking-wide text-slate-300">Horas</div>
+            </div>
+            <div class="glass rounded-xl p-4 text-center">
+              <div id="cd-m" class="text-3xl md:text-4xl font-black">--</div>
+              <div class="text-[10px] md:text-xs uppercase tracking-wide text-slate-300">Min</div>
+            </div>
+            <div class="glass rounded-xl p-4 text-center">
+              <div id="cd-s" class="text-3xl md:text-4xl font-black">--</div>
+              <div class="text-[10px] md:text-xs uppercase tracking-wide text-slate-300">Seg</div>
+            </div>
+          </div>
+          <p class="mt-2 text-[11px] text-slate-400">Oferta por tiempo limitado. Válido hasta el 1 de Septiembre de 2025.</p>
+        </div>
+
+        <div class="mt-8 flex items-center justify-center gap-3">
+          <a id="activar" href="https://checkout.wompi.co/l/VPOS_mUXCiU" target="_blank" rel="noopener noreferrer" class="btn-gold"><i class="fa-brands fa-whatsapp"></i> Quiero mi Beca </a>
+          <a href="#incluye" class="inline-flex items-center gap-2 px-4 py-3 rounded-lg border border-white/10 bg-white/5 hover:bg-white/10">
+            <i class="fa-solid fa-circle-info text-[color:var(--cyan)]"></i> Ver detalles
+          </a>
+        </div>
+
+        <!-- Cupos -->
+        <div class="mt-10 grid sm:grid-cols-3 gap-6 items-center">
+          <div class="text-center">
+            <div class="text-4xl font-extrabold text-cyan-300" id="cuposLeft">--</div>
+            <div class="text-xs uppercase tracking-wide text-slate-300">Cupos disponibles</div>
+          </div>
+          <div class="text-center">
+            <div class="relative inline-flex items-center justify-center">
+              <span class="absolute inline-flex h-12 w-12 rounded-full bg-[color:var(--gold)] opacity-30 animate-ping"></span>
+              <span class="relative inline-flex rounded-full h-12 w-12 items-center justify-center bg-[color:var(--gold)] text-slate-900 font-extrabold" id="cuposTotal">--</span>
+            </div>
+            <div class="text-xs uppercase tracking-wide text-slate-300 mt-2">Total</div>
+          </div>
+          <div class="text-center">
+            <div class="text-4xl font-extrabold text-white" id="cuposUsed">--</div>
+            <div class="text-xs uppercase tracking-wide text-slate-300">Asignados</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 pilares -->
+  <section class="py-14 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-6">
+      <div class="glass rounded-2xl p-6">
+        <div class="flex items-start gap-3">
+          <i class="fa-solid fa-ribbon text-cyan-300 text-xl mt-1"></i>
+          <div>
+            <h3 class="font-bold text-white">Beca académica exclusiva</h3>
+            <p class="text-slate-300 text-sm mt-1">Solo para alumnos F&G que cursaron alguno de nuestros diplomados o estan inscritos en Odontología 2025. Reconocemos tu pertenencia a nuestro ecosistema.</p>
+          </div>
+        </div>
+      </div>
+      <div class="glass rounded-2xl p-6">
+        <div class="flex items-start gap-3">
+          <i class="fa-solid fa-shield-heart text-cyan-300 text-xl mt-1"></i>
+          <div>
+            <h3 class="font-bold text-white">Mantiene el valor</h3>
+            <p class="text-slate-300 text-sm mt-1">El precio oficial no cambia; la beca aplica por pertenencia, no es una rebaja masiva.</p>
+          </div>
+        </div>
+      </div>
+      <div class="glass rounded-2xl p-6">
+        <div class="flex items-start gap-3">
+          <i class="fa-solid fa-scale-balanced text-cyan-300 text-xl mt-1"></i>
+          <div>
+            <h3 class="font-bold text-white">Términos claros</h3>
+            <p class="text-slate-300 text-sm mt-1">No transferible ni acumulable con preventa (10% / 5%) u otras promociones.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Incluye -->
+  <section id="incluye" class="py-16 bg-slate-900/40 border-y border-white/10">
+    <div class="max-w-7xl mx-auto px-4">
+      <h3 class="text-2xl md:text-3xl font-extrabold text-center">¿Qué incluye la Beca Doble?</h3>
+      <div class="mt-8 grid md:grid-cols-4 gap-6">
+        <div class="glass rounded-xl p-6">
+          <h4 class="font-bold"><i class="fa-solid fa-clipboard-check text-[color:var(--gold)] mr-2"></i>Matrícula -50%</h4>
+          <p class="text-sm text-slate-300 mt-2">Acceso completo a Medicina Interna 2026 con 50% sobre el precio vigente (según categoría).</p>
+        </div>
+        <div class="glass rounded-xl p-6">
+          <h4 class="font-bold"><i class="fa-solid fa-chalkboard-user text-[color:var(--gold)] mr-2"></i>Masterclass exclusiva</h4>
+          <p class="text-sm text-slate-300 mt-2">“3 decisiones clínicas donde MI cambia el pronóstico” aplicado a casos dentales.</p>
+        </div>
+        <div class="glass rounded-xl p-6">
+          <h4 class="font-bold"><i class="fa-solid fa-file-pdf text-[color:var(--gold)] mr-2"></i>Mini-kit rutas diagnósticas</h4>
+          <p class="text-sm text-slate-300 mt-2">PDFs con protocolos para urgencias que conectan odontología y MI.</p>
+        </div>
+        <div class="glass rounded-xl p-6">
+          <h4 class="font-bold"><i class="fa-solid fa-comments text-[color:var(--gold)] mr-2"></i>Sesión Q&A</h4>
+          <p class="text-sm text-slate-300 mt-2">30 minutos de tutoría aplicada a tus casos reales.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo reclamar -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-6">
+      <div class="glass rounded-2xl p-6">
+        <div class="flex items-start gap-3">
+          <div class="w-8 h-8 rounded-lg bg-[color:var(--cyan)]/20 border border-[color:var(--cyan)]/40 flex items-center justify-center font-extrabold text-[color:var(--cyan)] flex-shrink-0">1</div>
+          <div>
+            <h4 class="font-bold">Verifica tu elegibilidad</h4>
+            <p class="text-sm text-slate-300 mt-1">Ser alumno F&G inscrito en Odontología 2025 (mismo correo/WhatsApp del registro).</p>
+          </div>
+        </div>
+      </div>
+      <div class="glass rounded-2xl p-6">
+        <div class="flex items-start gap-3">
+          <div class="w-8 h-8 rounded-lg bg-[color:var(--cyan)]/20 border border-[color:var(--cyan)]/40 flex items-center justify-center font-extrabold text-[color:var(--cyan)] flex-shrink-0">2</div>
+          <div>
+            <h4 class="font-bold">Solicita tu código</h4>
+            <p class="text-sm text-slate-300 mt-1">Escríbenos por WhatsApp y te asignamos un cupón personal.</p>
+          </div>
+        </div>
+      </div>
+      <div class="glass rounded-2xl p-6">
+        <div class="flex items-start gap-3">
+          <div class="w-8 h-8 rounded-lg bg-[color:var(--cyan)]/20 border border-[color:var(--cyan)]/40 flex items-center justify-center font-extrabold text-[color:var(--cyan)] flex-shrink-0">3</div>
+          <div>
+            <h4 class="font-bold">Activa dentro de 72 h</h4>
+            <p class="text-sm text-slate-300 mt-1">Puedes pagar de contado o por cuotas; la beca se mantiene.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Precios con Config -->
+  <section class="py-16 bg-slate-900/40 border-y border-white/10">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex items-end justify-between gap-4 flex-wrap">
+        <div>
+          <h3 class="text-2xl md:text-3xl font-extrabold">Precios con Beca Doble (−50%)</h3>
+          <p class="text-slate-400 text-sm mt-2">Completa los campos PVP en el panel de configuración para ver los valores con beca.</p>
+        </div>
+        <button id="configToggle2" class="inline-flex items-center gap-2 text-xs px-3 py-2 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10">
+          <i class="fa-solid fa-sliders"></i>
+          Configurar
+        </button>
+      </div>
+
+      <!-- ADMIN CONFIG (oculto por defecto) -->
+      <div id="adminConfig" class="hidden mt-6 glass rounded-2xl p-6">
+        <p class="text-xs text-slate-300 mb-3">Panel visible solo para edición. Puedes eliminar esta sección al publicar.</p>
+        <div class="grid md:grid-cols-4 gap-4">
+          <div>
+            <label for="pvpProfCop" class="text-xs text-slate-400">PVP Profesional (COP)</label>
+            <input id="pvpProfCop" type="number" placeholder="950000" class="mt-1 w-full px-3 py-2 rounded-lg bg-white/10 border border-white/10" />
+          </div>
+          <div>
+            <label for="pvpEstCop" class="text-xs text-slate-400">PVP Estudiante (COP)</label>
+            <input id="pvpEstCop" type="number" placeholder="850000" class="mt-1 w-full px-3 py-2 rounded-lg bg-white/10 border border-white/10" />
+          </div>
+          <div>
+            <label for="pvpExtUsd" class="text-xs text-slate-400">PVP Extranjero (USD)</label>
+            <input id="pvpExtUsd" type="number" placeholder="300" class="mt-1 w-full px-3 py-2 rounded-lg bg-white/10 border border-white/10" />
+          </div>
+          <div>
+            <label for="cuposInput" class="text-xs text-slate-400">Cupos totales</label>
+            <input id="cuposInput" type="number" placeholder="50" class="mt-1 w-full px-3 py-2 rounded-lg bg-white/10 border border-white/10" />
+          </div>
+        </div>
+        <div class="mt-4 flex items-center gap-3">
+          <button id="saveConfig" class="btn-gold"><i class="fa-solid fa-save"></i> Guardar</button>
+          <button id="resetConfig" class="inline-flex items-center gap-2 px-4 py-3 rounded-lg border border-white/10 bg-white/5 hover:bg-white/10"><i class="fa-solid fa-rotate-left"></i> Restablecer</button>
+        </div>
+      </div>
+
+      <!-- Cards precios -->
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <div class="bg-white/95 rounded-2xl p-6 text-slate-900 shadow">
+          <h4 class="text-xl font-extrabold text-[color:var(--blue)] flex items-center gap-2"><i class="fa-solid fa-user-tie"></i> Profesional (COP)</h4>
+          <ul class="mt-3 space-y-1 text-slate-700">
+            <li>PVP oficial: <span class="font-extrabold" id="pvpProfCopTxt">—</span></li>
+            <li>Con Beca Doble: <span class="font-extrabold text-emerald-700" id="becaProfCopTxt">—</span></li>
+            <li><span class="inline-block rounded bg-emerald-100 px-2 py-0.5 text-xs font-bold text-emerald-700">−50%</span></li>
+          </ul>
+        </div>
+        <div class="bg-white/95 rounded-2xl p-6 text-slate-900 shadow">
+          <h4 class="text-xl font-extrabold text-[color:var(--blue)] flex items-center gap-2"><i class="fa-solid fa-user-graduate"></i> Estudiante (COP)</h4>
+          <ul class="mt-3 space-y-1 text-slate-700">
+            <li>PVP oficial: <span class="font-extrabold" id="pvpEstCopTxt">—</span></li>
+            <li>Con Beca Doble: <span class="font-extrabold text-emerald-700" id="becaEstCopTxt">—</span></li>
+            <li><span class="inline-block rounded bg-emerald-100 px-2 py-0.5 text-xs font-bold text-emerald-700">−50%</span></li>
+          </ul>
+        </div>
+        <div class="bg-white/95 rounded-2xl p-6 text-slate-900 shadow">
+          <h4 class="text-xl font-extrabold text-[color:var(--blue)] flex items-center gap-2"><i class="fa-solid fa-globe"></i> Extranjero (USD)</h4>
+          <ul class="mt-3 space-y-1 text-slate-700">
+            <li>PVP oficial: <span class="font-extrabold" id="pvpExtUsdTxt">—</span></li>
+            <li>Con Beca Doble: <span class="font-extrabold text-emerald-700" id="becaExtUsdTxt">—</span></li>
+            <li><span class="inline-block rounded bg-emerald-100 px-2 py-0.5 text-xs font-bold text-emerald-700">−50%</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Términos y FAQ -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <h3 class="text-2xl md:text-3xl font-extrabold text-center">Términos y preguntas frecuentes</h3>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="glass rounded-xl p-6">
+          <h4 class="font-bold"><i class="fa-solid fa-id-badge text-cyan-300 mr-2"></i>Elegibilidad</h4>
+          <p class="text-sm text-slate-300 mt-2">Inscrito en Odontología 2025 (correo/WhatsApp deben coincidir). 1 cupón por alumno.</p>
+        </div>
+        <div class="glass rounded-xl p-6">
+          <h4 class="font-bold"><i class="fa-solid fa-hourglass-start text-cyan-300 mr-2"></i>Vigencia</h4>
+          <p class="text-sm text-slate-300 mt-2">La beca vence en la fecha indicada o al agotar cupos.</p>
+        </div>
+        <div class="glass rounded-xl p-6">
+          <h4 class="font-bold"><i class="fa-solid fa-triangle-exclamation text-cyan-300 mr-2"></i>Importante</h4>
+          <p class="text-sm text-slate-300 mt-2">No acumulable con otros descuentos. Si cancelas Odontología, la beca queda anulada.</p>
+        </div>
+      </div>
+
+      <div class="mt-8 max-w-3xl mx-auto">
+          <details class="glass rounded-xl p-6">
+            <summary class="cursor-pointer font-bold">¿Puedo pagar por cuotas?</summary>
+            <p class="text-sm text-slate-300 mt-2">Sí, contado o cuotas. El beneficio −50% se mantiene en ambos casos.</p>
+          </details>
+          <details class="mt-3 glass rounded-xl p-6">
+            <summary class="cursor-pointer font-bold">¿La beca es transferible?</summary>
+            <p class="text-sm text-slate-300 mt-2">No, es personal e intransferible.</p>
+          </details>
+          <details class="mt-3 glass rounded-xl p-6">
+            <summary class="cursor-pointer font-bold">¿Cómo funciona el temporizador?</summary>
+            <p class="text-sm text-slate-300 mt-2">El temporizador muestra el tiempo restante hasta una fecha fija. Si lo deseas, puedes editar el atributo <code>data-deadline</code> del elemento con id <code>countdown</code> y colocar una fecha ISO (ej: <code>2025-09-01T23:59:00-05:00</code>). Si lo dejas vacío, se activará un conteo de 72h desde la primera visita del usuario.</p>
+          </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA final -->
+  <section class="py-16 bg-slate-900/60 border-y border-white/10">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h3 class="text-2xl md:text-4xl font-black">Aprovecha tu pertenencia: −50% en tu segunda especialidad</h3>
+      <p class="mt-2 text-slate-300">Combina Odontología con Medicina Interna y eleva tu criterio clínico y tu posicionamiento profesional.</p>
+      <div class="mt-6">
+        <a href="https://wa.me/message/5CXC7KDNNWXPF1" target="_blank" rel="noopener noreferrer" class="btn-gold"><i class="fa-brands fa-whatsapp"></i> Activar Beca por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10">
+    <div class="max-w-7xl mx-auto px-4 text-center text-slate-400 text-sm">
+      <p>© <span id="year"></span> F&G Educational Society · Todos los derechos reservados.</p>
+      <p class="mt-1">Beca sujeta a validación de elegibilidad y disponibilidad de cupos.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/message/5CXC7KDNNWXPF1" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="wa-fab group">
+    <span class="ping"></span>
+    <img src="https://i.imgur.com/Or5tNHl.png" alt="WhatsApp" class="relative w-14 h-14 rounded-full shadow-glow object-cover group-hover:scale-105 transition" loading="lazy" />
+  </a>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Utils
+      const fmtCOP = new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 });
+      const fmtUSD = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 2 });
+
+      const $ = (sel) => document.querySelector(sel);
+      const on = (el, ev, cb) => el && el.addEventListener(ev, cb);
+
+      // Set current year
+      $('#year').textContent = new Date().getFullYear();
+
+      // Admin config toggle
+      const configBtn = $('#configToggle2');
+      const panel = $('#adminConfig');
+      on(configBtn, 'click', () => panel.classList.toggle('hidden'));
+
+      // Config inputs
+      const inputs = {
+        pvpProfCop: $('#pvpProfCop'), pvpEstCop: $('#pvpEstCop'), pvpExtUsd: $('#pvpExtUsd'), cupos: $('#cuposInput')
+      };
+      
+      // Initialize with default values if not set
+      function initializeData() {
+        if (!localStorage.getItem('becaDobleCfg')) {
+          const defaultConfig = { pvpProfCop: 950000, pvpEstCop: 850000, pvpExtUsd: 300, cupos: 50 };
+          localStorage.setItem('becaDobleCfg', JSON.stringify(defaultConfig));
+        }
+        if (!localStorage.getItem('becaDobleCuposUsed')) {
+          localStorage.setItem('becaDobleCuposUsed', '8'); // Simulate some initial signups
+        }
+      }
+
+      function loadConfig(){
+        try{
+          const data = JSON.parse(localStorage.getItem('becaDobleCfg')||'{}');
+          inputs.pvpProfCop.value = data.pvpProfCop || '';
+          inputs.pvpEstCop.value = data.pvpEstCop || '';
+          inputs.pvpExtUsd.value = data.pvpExtUsd || '';
+          inputs.cupos.value = data.cupos || '';
+          applyPrices();
+          applyCupos();
+        }catch(e){ console.warn("Error loading config:", e) }
+      }
+
+      function saveConfig(){
+        const data = {
+          pvpProfCop: +inputs.pvpProfCop.value || 0,
+          pvpEstCop: +inputs.pvpEstCop.value || 0,
+          pvpExtUsd: +inputs.pvpExtUsd.value || 0,
+          cupos: +inputs.cupos.value || 30
+        };
+        localStorage.setItem('becaDobleCfg', JSON.stringify(data));
+        applyPrices();
+        applyCupos();
+      }
+
+      function resetConfig(){ 
+        localStorage.removeItem('becaDobleCfg'); 
+        localStorage.removeItem('becaDobleCuposUsed');
+        Object.values(inputs).forEach(i=> i && (i.value='')); 
+        initializeData(); // Re-initialize with defaults
+        loadConfig();
+      }
+
+      on($('#saveConfig'), 'click', saveConfig);
+      on($('#resetConfig'), 'click', resetConfig);
+
+      function applyPrices(){
+        const cfg = JSON.parse(localStorage.getItem('becaDobleCfg')||'{}');
+        const p1 = +cfg.pvpProfCop || 0, p2 = +cfg.pvpEstCop || 0, p3 = +cfg.pvpExtUsd || 0;
+        $('#pvpProfCopTxt').textContent = p1? fmtCOP.format(p1): '—';
+        $('#pvpEstCopTxt').textContent = p2? fmtCOP.format(p2): '—';
+        $('#pvpExtUsdTxt').textContent = p3? fmtUSD.format(p3): '—';
+        $('#becaProfCopTxt').textContent = p1? fmtCOP.format(p1*0.5): '—';
+        $('#becaEstCopTxt').textContent = p2? fmtCOP.format(p2*0.5): '—';
+        $('#becaExtUsdTxt').textContent = p3? fmtUSD.format(p3*0.5): '—';
+      }
+
+      function applyCupos(){
+        const cfg = JSON.parse(localStorage.getItem('becaDobleCfg')||'{}');
+        const total = +cfg.cupos || 0;
+        const used = +localStorage.getItem('becaDobleCuposUsed') || 0;
+        const left = Math.max(total - used, 0);
+        $('#cuposTotal').textContent = total;
+        $('#cuposUsed').textContent = used;
+        $('#cuposLeft').textContent = left;
+      }
+
+      function startCountdown(){
+        const el = $('#countdown');
+        if(!el) return;
+        let deadlineStr = el.getAttribute('data-deadline');
+        let deadlineMs;
+
+        if(deadlineStr){
+          deadlineMs = new Date(deadlineStr).getTime();
+        } else {
+          let start = localStorage.getItem('becaDobleStart');
+          if(!start){
+            start = Date.now();
+            localStorage.setItem('becaDobleStart', start);
+          }
+          deadlineMs = +start + 72*60*60*1000; // 72h default
+        }
+
+        const iv = setInterval(() => {
+          const now = Date.now();
+          const diff = Math.max(deadlineMs - now, 0);
+          const d = Math.floor(diff / (1000*60*60*24));
+          const h = Math.floor((diff / (1000*60*60)) % 24);
+          const m = Math.floor((diff / (1000*60)) % 60);
+          const s = Math.floor((diff / 1000) % 60);
+          $('#cd-d').textContent = String(d).padStart(2,'0');
+          $('#cd-h').textContent = String(h).padStart(2,'0');
+          $('#cd-m').textContent = String(m).padStart(2,'0');
+          $('#cd-s').textContent = String(s).padStart(2,'0');
+          if(diff <= 0) clearInterval(iv);
+        }, 1000);
+      }
+
+      // Initial execution
+      initializeData();
+      loadConfig();
+      startCountdown();
+    });
+  </script>
+</body>
+</html>
